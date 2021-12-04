@@ -25,6 +25,7 @@ async function getWallets() {
                 console.log(err);
         }
 }
+getWallets();
 
 // Or the same thing using promises
 let walletWithPromise = new Wallet();
@@ -35,8 +36,6 @@ walletWithPromise.getWallets()
 .catch(error => {
         console.log(error);
 });
-
-getWallets();
 
 ```
 
