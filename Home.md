@@ -12,8 +12,8 @@ You can install the library using the command below.
 
 _This function grabs a list of wallets._
 
-Example:
 ```javascript
+// Example:
 const { Wallet } = require('chia-javascript');
 
 async function getWallets() {
@@ -27,7 +27,7 @@ async function getWallets() {
 }
 getWallets();
 
-// Or the same thing using promises
+// Example using promises:
 let walletWithPromise = new Wallet();
 walletWithPromise.getWallets()
 .then(response => {
@@ -37,10 +37,7 @@ walletWithPromise.getWallets()
         console.log(error);
 });
 
-```
-
-Response:
-```javascript
+// Example Response:
 {
   success: true,
   wallets: [ { data: '', id: 1, name: 'Chia Wallet', type: 0 } ]
