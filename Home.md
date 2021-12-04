@@ -1,14 +1,14 @@
 Welcome to the official chia-javascript documentation! Below you will find info and examples for all of the functionality in this library.
 
-## Installation
+# Installation
 You can install the library using the command below.
 
 `npm install chia-javascript`
 
-## Full Documentation
+# Full Documentation
 
-#### Wallet
-**getWallets()**
+## Wallet
+### getWallets()
 
 _This function grabs a list of wallets._
 
